@@ -4,10 +4,10 @@ pipeline {
     environment {
         // AWS setup
         AWS_DEFAULT_REGION = 'us-east-1'
-        S3_BUCKET = '<BUCKET NAME>'
+        S3_BUCKET = 'jenkins-web-app'
 
         // App Server setup
-        APP_SERVER_IP = '<APP_SERVER_PUBLIC_IP>' // e.g. 3.91.10.20 (just the IP, no port)
+        APP_SERVER_IP = '13.220.91.246' // e.g. 3.91.10.20 (just the IP, no port)
         APP_SERVER_USER = 'ec2-user'
         SSH_CREDENTIAL_ID = 'app-server-ssh-key' // ID of the credential in Jenkins
 
